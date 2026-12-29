@@ -1,0 +1,80 @@
+@charset "UTF-8";
+
+:root{
+    --cor01: #210B25;
+    --cor02: #C90020;
+    --cor03: #FFB91F;
+    --core04: #50af08;
+}
+
+header{
+    background-color: var(--cor01);
+}
+
+main h1{
+    text-align: center;
+    color: white;
+    background-color: #db812e;
+}
+
+main h2{
+    text-shadow: 0px 0px 8px rgba(0, 0, 0, 0.555);
+    color: white;
+}
+
+main ul{
+    color: white;
+}
+
+#jabuticaba h2{
+    color: white;
+    background-image: linear-gradient(to right, var(--cor01), transparent);
+}
+
+#jabuticaba h3{
+    background-color: var(--cor01);
+}
+
+#jabuticaba ul{
+    background-color: rgb(53, 12, 53);
+}
+
+#manga h2{
+    background-image: linear-gradient(to right, var(--cor03), transparent);
+}
+
+#manga h3{
+    background-color: var(--cor03);
+}
+
+#manga ul{
+    background-color: var(--cor03);
+}
+
+#goiaba h2{
+    background-image: linear-gradient(to right, var(--core04), transparent);
+}
+
+#goiaba h3{
+    background-color: var(--core04);
+}
+
+#goiaba ul{
+    background-color: var(--core04);
+}
+
+#acerola h2{
+    background-image: linear-gradient(to right, var(--cor02), transparent);
+}
+
+#acerola h3{
+    background-color: var(--cor02);
+}
+
+#acerola ul{
+    background-color: var(--cor02);
+}
+
+footer{
+    background-color: var(--cor01);
+}
